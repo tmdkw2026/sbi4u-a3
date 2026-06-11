@@ -1,0 +1,164 @@
+*{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+body{
+    height: 10000px;
+    width: 10000px;
+    overflow: visible;
+    background-color: #ffffff;
+}
+.controls{
+    position: sticky;
+    display: flex;
+    width: 800px;
+    height: 50px;
+    top: 0;
+    left: 0;
+    z-index: +2;
+}
+button{
+    font-weight: bold;
+    height: 5vh;
+    width: 5vw;
+    font-size: 30px;
+    margin: 10px;
+}
+#reset{
+  width: fit-content;
+  font-size: 20px;
+}
+
+#dark, #light{
+  font-size: 20px;
+}
+
+
+.img-container {
+
+    position: absolute;
+
+  width: 100vw;
+  top: 3000px;
+  left: 3000px;
+  overflow: visible;
+
+
+}
+
+#zoomImage {
+
+  transform-origin: center center;
+
+  transition: transform 0.2s ease;
+
+  display: block;
+
+  max-width: 100%;
+
+
+}
+
+#zoomIn{
+  position: sticky;
+  top: 0;
+}
+
+.cls-1, .cls-2, .cls-3 {
+        fill: #d916a8;
+      }
+
+      .cls-4, .cls-5, .cls-2, .cls-6, .cls-7 {
+        stroke-width: 2px;
+      }
+      
+      .selected{
+        stroke-width: 8px;
+      }
+
+      .cls-4:hover, .cls-5:hover, .cls-2:hover, .cls-6:hover, .cls-7:hover{
+        stroke-width: 8px;
+      }
+
+      .cls-4, .cls-8, .cls-9 {
+        stroke: #1071e5;
+      }
+
+      .cls-4, .cls-10, .cls-9 {
+        fill: #1071e5;
+      }
+
+      .cls-11, .cls-12, .cls-13, .cls-8, .cls-14, .cls-15, .cls-16, .cls-17, .cls-18, .cls-19, .cls-20, .cls-9, .cls-3, .cls-21, .cls-22 {
+        stroke-width: 2px;
+      }
+
+      .cls-11, .cls-23 {
+        fill: #fff7a1;
+      }
+
+      .cls-11, .cls-23, .cls-14, .cls-15, .cls-24, .cls-21, .cls-22 {
+        stroke: #000;
+      }
+
+      .cls-12, .cls-6, .cls-25 {
+        fill: #008a0e;
+      }
+
+      .cls-12, .cls-6, .cls-18 {
+        stroke: #008a0e;
+      }
+
+      .cls-13, .cls-26, .cls-7 {
+        fill: #fcce14;
+      }
+
+      .cls-13, .cls-7, .cls-19 {
+        stroke: #fcce14;
+      }
+
+      .cls-5, .cls-27, .cls-17 {
+        fill: #cc4e00;
+      }
+
+      .cls-5, .cls-17, .cls-20 {
+        stroke: #cc4e00;
+      }
+
+      .cls-8, .cls-16, .cls-18, .cls-19, .cls-20 {
+        fill: none;
+      }
+
+      .cls-23, .cls-24 {
+        stroke-width: 4px;
+      }
+
+      .cls-14, .cls-24 {
+        fill: #cfe4ff;
+      }
+
+      .cls-2, .cls-16, .cls-3 {
+        stroke: #d916a8;
+      }
+
+      .cls-15 {
+        fill: #ffdda6;
+      }
+
+      .cls-21 {
+        fill: #ffd6f5;
+      }
+
+      .cls-28 {
+        fill: rgb(0, 0, 0);
+  
+      }
+
+      .cls-22 {
+        fill: #c3f7c8;
+      }
+
+ 
+
+      .cls-29 {
+        fill: #000000;
+      }
